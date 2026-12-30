@@ -1,0 +1,9 @@
+--- a/tests/invoice.pw.ts
++++ b/tests/invoice.pw.ts
+@@ -2,5 +2,5 @@
+ 
+ test('creates invoice', async ({ page }) => {
+-  await page.locator('#save-btn').click();
++  await page.getByRole('button', { name: 'Store invoice' }).click();
+ });
+ 

@@ -1,0 +1,19 @@
+{
+  "name": "@takeproof/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/main.js",
+  "types": "./dist/main.d.ts",
+  "bin": {
+    "takeproof": "./dist/main.js"
+  },
+  "dependencies": {
+    "@takeproof/bridge": "0.1.0",
+    "@takeproof/contracts": "0.1.0",
+    "@takeproof/core": "0.1.0",
+    "@takeproof/i18n": "0.1.0",
+    "@takeproof/server": "0.1.0",
+    "commander": "15.1.0"
+  }
+}

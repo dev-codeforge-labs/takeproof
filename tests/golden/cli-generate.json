@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "command": "generate",
+  "exitCode": 0,
+  "outputDir": "<OUTPUT_DIR>",
+  "playwrightVersion": "1.66.1",
+  "counts": {
+    "total": 2,
+    "passed": 2,
+    "passedOnRetry": 0,
+    "failed": 0,
+    "skipped": 0,
+    "expectedFailure": 0,
+    "noAssertions": 0,
+    "ownContextNoVideo": 0
+  },
+  "tickets": [
+    {
+      "ticket": "TMA-101",
+      "passedCount": 1,
+      "failedCount": 0
+    },
+    {
+      "ticket": "TMA-102",
+      "passedCount": 1,
+      "failedCount": 0
+    }
+  ],
+  "failures": []
+}

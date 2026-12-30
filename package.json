@@ -1,0 +1,56 @@
+{
+  "name": "takeproof-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
+  },
+  "workspaces": [
+    "packages/contracts",
+    "packages/i18n",
+    "packages/bridge",
+    "packages/core",
+    "packages/server",
+    "packages/cli",
+    "packages/ui"
+  ],
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "build:ts": "node node_modules/typescript/bin/tsc -b",
+    "build:bridge": "node scripts/build-bridge.mjs",
+    "build:ui": "node scripts/run-ng.mjs build",
+    "build": "node scripts/run-seq.mjs build:ts build:bridge build:ui",
+    "package": "node scripts/package.mjs",
+    "check:types": "node scripts/run-seq.mjs build:ts check:ui-types",
+    "check:ui-types": "node node_modules/typescript/bin/tsc -p packages/ui/tsconfig.app.json --noEmit",
+    "check:lint": "node node_modules/eslint/bin/eslint.js .",
+    "check:format": "node node_modules/prettier/bin/prettier.cjs --check .",
+    "check:arch": "node scripts/check-architecture.mjs",
+    "check:i18n": "node scripts/check-i18n.mjs",
+    "check": "node scripts/run-seq.mjs check:types check:lint check:format check:arch check:i18n",
+    "test:unit:root": "node node_modules/vitest/vitest.mjs run --project unit",
+    "test:unit:ui": "node scripts/run-ng.mjs test --watch=false",
+    "test:unit": "node scripts/run-parallel.mjs test:unit:root test:unit:ui",
+    "test:integration": "node node_modules/vitest/vitest.mjs run --project integration",
+    "test:e2e": "node scripts/run-e2e.mjs",
+    "test:phase": "node scripts/run-seq.mjs build test:integration test:e2e",
+    "test:final": "node scripts/run-seq.mjs check clean build package test:unit test:integration test:e2e"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.1",
+    "@types/archiver": "8.0.0",
+    "@types/node": "26.6.12",
+    "esbuild": "0.28.2",
+    "eslint": "10.17.0",
+    "jsdom": "31.3.0",
+    "playwright-test-150": "npm:@playwright/test@1.50.1",
+    "playwright-test-156": "npm:@playwright/test@1.56.1",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
+  }
+}

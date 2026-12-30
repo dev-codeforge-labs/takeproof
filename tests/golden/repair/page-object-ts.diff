@@ -1,0 +1,9 @@
+--- a/pages/invoice.page.ts
++++ b/pages/invoice.page.ts
+@@ -3,5 +3,5 @@
+     this.customer = this.page.getByLabel('Customer');
+     // Save button
+-    this.saveButton = this.page.locator('#save-btn');
++    this.saveButton = this.page.getByRole('button', { name: 'Store invoice' });
+   }
+ }

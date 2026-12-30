@@ -1,0 +1,5 @@
+{
+  "name": "fixture-basic-esm",
+  "private": true,
+  "type": "module"
+}

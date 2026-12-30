@@ -1,0 +1,8 @@
+--- a/tests/chain.pw.ts
++++ b/tests/chain.pw.ts
+@@ -1,4 +1,4 @@
+ async function run(page: any) {
+-  await page.locator('.toolbar').locator('#save-btn').first().click();
++  await page.getByRole('button', { name: 'Store invoice' }).click();
+ }
+ 

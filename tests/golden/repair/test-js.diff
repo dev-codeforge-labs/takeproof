@@ -1,0 +1,8 @@
+--- a/tests/invoice.pw.js
++++ b/tests/invoice.pw.js
+@@ -1,4 +1,4 @@
+ async function run(page) {
+-  await page.locator("#save-btn").click();
++  await page.getByRole("button", { name: "Store invoice" }).click();
+ }
+ 

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resumen de evidencias: TMA-102</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #111827; background: #f8fafc; line-height: 1.5; }
+    main { max-width: 1120px; margin: 0 auto; }
+    header { background: #ffffff; border: 1px solid #d1d5db; border-radius: 8px; padding: 20px; margin-bottom: 24px; }
+    h1 { margin: 0 0 8px 0; font-size: 1.6rem; color: #0f172a; }
+    h2 { font-size: 1.25rem; margin: 24px 0 12px 0; color: #0f172a; }
+    h3 { margin: 0; font-size: 1.1rem; color: #0f172a; }
+    h4 { margin: 12px 0 8px 0; font-size: 0.95rem; color: #1f2937; }
+    .stats { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; padding: 0; margin: 12px 0 0 0; font-size: 0.9rem; color: #374151; }
+    .card { background: #ffffff; border: 1px solid #d1d5db; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+    .card-failed { border-left: 5px solid #b91c1c; }
+    .card-passed { border-left: 5px solid #15803d; }
+    .card-header { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .status-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+    .badge-passed { background: #dcfce7; color: #14532d; border: 1px solid #86efac; }
+    .badge-failed { background: #fee2e2; color: #7f1d1d; border: 1px solid #fca5a5; }
+    .warnings { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+    .warning-pill { background: #fef3c7; color: #78350f; border: 1px solid #f59e0b; border-radius: 4px; padding: 2px 8px; font-size: 0.82rem; }
+    .meta-grid { display: flex; flex-wrap: wrap; gap: 14px; margin: 12px 0; font-size: 0.88rem; color: #374151; }
+    .meta-grid dt { font-weight: 500; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+    figure { margin: 0; }
+    .shot img { width: 100%; height: auto; border: 1px solid #cbd5e1; border-radius: 4px; display: block; }
+    figcaption { font-size: 0.82rem; color: #374151; margin-top: 4px; word-break: break-word; }
+    video { width: 100%; max-width: 720px; border: 1px solid #cbd5e1; border-radius: 4px; background: #000000; }
+    .diagnosis { background: #fef2f2; border: 1px solid #fecaca; border-radius: 6px; padding: 12px; margin: 12px 0; }
+    .diagnosis pre { white-space: pre-wrap; word-break: break-word; background: #ffffff; border: 1px solid #e5e7eb; padding: 10px; border-radius: 4px; font-size: 0.85rem; color: #111827; }
+    .muted { color: #4b5563; font-size: 0.9rem; }
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .card { break-inside: avoid; }
+      video { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Resumen de evidencias: TMA-102</h1>
+      <p class="muted">Generado: 27 dic 2026, 12:00 · Versión de Takeproof: 0.1.0</p>
+      <ul class="stats">
+        <li>Pruebas: 3</li>
+        <li>Superadas: 1</li>
+        <li>Fallidas: 1</li>
+        <li>Omitidas: 1</li>
+        <li>Fallo esperado: 0</li>
+        <li>Tamaño total: 8 kB</li>
+      </ul>
+    </header>
+    <section class="group" aria-labelledby="passed-heading">
+      <h2 id="passed-heading">Superadas: 1</h2>
+      <article class="card card-passed">
+      <div class="card-header">
+        <h3>Creates invoice</h3>
+        <div class="status-row">
+          <span class="badge badge-passed">Superada en reintento</span>
+          <ul class="warnings" aria-label="Avisos">
+          <li class="warning-pill">Esta prueba se superó solo tras un reintento.</li>
+        </ul>
+        </div>
+      </div>
+      <dl class="meta-grid">
+        <div><dt>Proyecto: chromium</dt></div>
+        <div><dt>Duración: 1.45 s</dt></div>
+        <div><dt>Intentos: 2</dt></div>
+        <div><dt>Aserciones: 1</dt></div>
+        <div><dt>Tamaño total: 7 kB</dt></div>
+        <div><dt>Origen: tests/invoices.pw.ts:4</dt></div>
+      </dl>
+      
+      <div class="media-block">
+          <h4>Capturas</h4>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="creates-invoice/01-step.png">
+                <img src="creates-invoice/01-step.png" alt="Creates invoice - Step 1" loading="lazy" />
+              </a>
+              <figcaption>01-step.png (1 kB)</figcaption>
+            </figure>
+            <figure class="shot">
+              <a href="creates-invoice/99-final.png">
+                <img src="creates-invoice/99-final.png" alt="Creates invoice - final" loading="lazy" />
+              </a>
+              <figcaption>99-final.png (2 kB)</figcaption>
+            </figure>
+          </div>
+        </div>
+      <div class="media-block">
+          <h4>Vídeos</h4>
+          <figure class="video-wrap">
+            <video controls preload="metadata" aria-label="Creates invoice - video.mp4">
+              <source src="creates-invoice/video.mp4" type="video/mp4" />
+            </video>
+            <figcaption>video.mp4 (4 kB)</figcaption>
+          </figure>
+        </div>
+      
+    </article>
+    </section>
+    <section class="group group-failed" aria-labelledby="failed-heading">
+      <h2 id="failed-heading">Pruebas fallidas (no publicadas como evidencia superada)</h2>
+      <article class="card card-failed">
+      <div class="card-header">
+        <h3>Deletes invoice</h3>
+        <div class="status-row">
+          <span class="badge badge-failed">Fallida</span>
+          
+        </div>
+      </div>
+      <dl class="meta-grid">
+        <div><dt>Proyecto: chromium</dt></div>
+        <div><dt>Duración: 900 ms</dt></div>
+        <div><dt>Intentos: 1</dt></div>
+        <div><dt>Aserciones: 0</dt></div>
+        <div><dt>Tamaño total: 1 kB</dt></div>
+        <div><dt>Origen: tests/invoices.pw.ts:18</dt></div>
+      </dl>
+      <section class="diagnosis" aria-label="Diagnóstico">
+        <h4>Diagnóstico: Elemento no encontrado</h4>
+        <p>Ningún elemento de la página coincidió con el localizador antes de agotarse el tiempo de la acción.</p>
+        <p><strong>Siguiente paso sugerido:</strong> Revisa la captura del fallo para ver si cambió la interfaz o si la pantalla no cargó, y valora ejecutar &quot;takeproof repair&quot;.</p>
+        <p class="meta-line">Origen: tests/invoices.pw.ts:20</p>
+        <details>
+          <summary>Mensaje original de Playwright</summary>
+          <pre>TimeoutError: waiting for locator(&#39;#missing-btn&#39;)</pre>
+        </details>
+      </section>
+      <div class="media-block">
+          <h4>Capturas</h4>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="_failed/deletes-invoice/99-final.png">
+                <img src="_failed/deletes-invoice/99-final.png" alt="Deletes invoice - final" loading="lazy" />
+              </a>
+              <figcaption>99-final.png (1 kB)</figcaption>
+            </figure>
+          </div>
+        </div>
+      
+      
+    </article>
+    </section>
+  </main>
+</body>
+</html>

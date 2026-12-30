@@ -1,0 +1,16 @@
+{
+  "plan": "docs/specs/PLAN.md",
+  "progress": "docs/specs/PROGRESS.md",
+  "stop_file": "docs/specs/STOP.md",
+  "log_dir": ".orchestrator/logs",
+  "unit_test_command": ["npm run check", "npm run test:unit"],
+  "phase_test_command": ["npm run test:phase"],
+  "final_test_command": ["npm ci", "npm run test:final"],
+  "max_attempts": 3,
+  "timeout_minutes": 60,
+  "test_timeout_minutes": 30,
+  "default_provider": "claude",
+  "provider_order": ["claude", "codex", "gemini"],
+  "review": { "tiers": ["T1"] },
+  "git": { "commit": true, "init_if_missing": true, "commit_blocked": true, "co_authored_by": null }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@takeproof/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@takeproof/bridge": "0.1.0",
+    "@takeproof/contracts": "0.1.0",
+    "@takeproof/i18n": "0.1.0",
+    "archiver": "8.0.0",
+    "ts-morph": "29.1.1"
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "5.3.0"
+  }
+}
