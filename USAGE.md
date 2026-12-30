@@ -13,6 +13,7 @@ This document covers the daily work and lists every command. To install Takeproo
 - [Web interface](#web-interface)
 - [Settings](#settings)
 - [Use it in a script](#use-it-in-a-script)
+- [Build the package from source](#build-the-package-from-source)
 - [Command reference](#command-reference)
 - [Solve common problems](#solve-common-problems)
 
@@ -279,6 +280,42 @@ takeproof generate --tests ./tests --output ./evidence --json
 | `130`     | Cancelled. Nothing was published                                     |
 
 `session login` needs a person, so it does not work in a script. Without a terminal, `repair` only saves its proposals, and changes no file until someone runs `repair --apply`.
+
+## Build the package from source
+
+To generate the installable tarball `dist/takeproof-0.1.0.tgz` from the repository, install workspace dependencies once (`npm ci`) and run the build helper script for your operating system:
+
+- **Windows (Command Prompt):**
+
+  ```cmd
+  build.cmd
+  ```
+
+- **Windows (PowerShell):**
+
+  ```powershell
+  .\build.cmd
+  ```
+
+- **Linux or macOS (Bash):**
+
+  ```sh
+  ./build.sh
+  ```
+
+Both scripts run the two npm steps defined in `package.json`:
+
+```sh
+npm run build
+npm run package
+```
+
+_(In Windows PowerShell, use `npm.cmd run build` and `npm.cmd run package` if script execution policy blocks `npm.ps1`.)_
+
+1. `npm run build` compiles the TypeScript packages (`build:ts`), builds the four zero-dependency CJS bridge bundles (`build:bridge`), and builds the Angular web interface (`build:ui`).
+2. `npm run package` executes `scripts/package.mjs`, bundling the CLI, core, server, contracts, six language catalogues, and pure-JS runtime dependencies into `bin/takeproof.mjs`, adding `bridge/*.cjs`, `ui/`, `README.md`, `INSTALL.md`, and `THIRD-PARTY-NOTICES.md`, keeping only `ffmpeg-static` as an optional dependency, and packing `dist/takeproof-0.1.0.tgz`.
+
+To run a full clean build, regenerate the package, and execute every static check and test suite, run `npm run test:final`. For installation instructions (including offline and corporate proxy setups), see [docs/install.md](docs/install.md).
 
 ## Command reference
 
